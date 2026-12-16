@@ -2,7 +2,7 @@ module github.com/goccy/bigquery-emulator
 
 go 1.24.0
 
-toolchain go1.24.2
+toolchain go1.26.11
 
 require (
 	cloud.google.com/go/bigquery v1.66.2
